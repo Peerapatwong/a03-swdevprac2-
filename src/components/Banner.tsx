@@ -2,7 +2,7 @@ import Image from 'next/image';
 import styles from './banner.module.css'
 
 const reqText:string = "where every event finds its venue";
-const announceText:string = "Find the venue that suits your style";
+const announceText:string = "Find the one that suits you";
 
 export default function Banner() {
     return (
